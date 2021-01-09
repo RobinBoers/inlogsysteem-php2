@@ -26,5 +26,6 @@
             <input type='password' name='pswd' placeholder="Wachtwoord...">
             <input type='submit' value="Inloggen">
         </form>
+        <p>Heb je nog geen account? <a href="aanmelden.php">Aanmelden</a></p>
 </body>
 </html>
